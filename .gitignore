@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+.venv
+.git
+__pycache__
+*.md
+*.txt
+*.pdf
+*.docx
+*.pptx
+*.xlsx
