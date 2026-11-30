@@ -1,0 +1,13 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: weather-pipeline-tests
+spec:
+  backoffLimit: 2
+  activeDeadlineSeconds: 600
+  template:
+    spec:
+      containers:
+        - name: tests
+          image: ghcr.io/melikakh2024/weather-pipeline:acdb65c3a2f3bcb30a425ef6bacda3f57010748a
+      restartPolicy: Never
